@@ -18,6 +18,16 @@ public sealed class PrintPreviewWindow : Window
         FlowDirection = FlowDirection.RightToLeft;
 
         var root = new DockPanel();
+        var heading = new Border
+        {
+            Background = (Brush)Application.Current.FindResource("BrandBrush"),
+            CornerRadius = new CornerRadius(9),
+            Padding = new Thickness(14, 9, 14, 9),
+            Margin = new Thickness(12, 12, 12, 0),
+            Child = new TextBlock { Text = "پیش‌نمایش چاپ", Foreground = Brushes.White, FontSize = 15, FontWeight = FontWeights.Bold }
+        };
+        DockPanel.SetDock(heading, Dock.Top);
+        root.Children.Add(heading);
         var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Left, Margin = new Thickness(12) };
         var print = new Button { Content = "چاپ", MinWidth = 100, Padding = new Thickness(12, 6, 12, 6), Margin = new Thickness(0, 0, 8, 0), IsDefault = true };
         print.Click += (_, _) => DialogResult = true;

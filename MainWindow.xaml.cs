@@ -44,10 +44,10 @@ public partial class MainWindow : Window
         FilterColumnDefinition.Width = _sidePanelsVisible ? new GridLength(300) : new GridLength(0);
         SplitterColumnDefinition.Width = _sidePanelsVisible ? new GridLength(6) : new GridLength(0);
 
-        TogglePanelsButton.Content = _sidePanelsVisible ? "\uE8A7" : "\uE8A9";
         var hint = _sidePanelsVisible
             ? "مخفی‌کردن فیلترها و مشخصات حساب"
             : "نمایش فیلترها و مشخصات حساب";
+        TogglePanelsButton.Header = hint;
         TogglePanelsButton.ToolTip = hint;
         System.Windows.Automation.AutomationProperties.SetName(TogglePanelsButton, hint);
     }

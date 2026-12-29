@@ -7,6 +7,30 @@
         Primary: #166534 (AA/AAA with white) · Focus: gold #B45309 · Surfaces: slate
     -->
     <Application.Resources>
+        <SolidColorBrush x:Key="BrandBrush" Color="#103C2B" />
+        <SolidColorBrush x:Key="GoldBrush" Color="#C6A45B" />
+        <Style x:Key="DialogHeaderStyle" TargetType="Border">
+            <Setter Property="Background" Value="{StaticResource BrandBrush}" />
+            <Setter Property="CornerRadius" Value="9" />
+            <Setter Property="Padding" Value="14,9" />
+            <Setter Property="Margin" Value="12,12,12,0" />
+        </Style>
+        <Style TargetType="Menu">
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="Foreground" Value="#204D36" />
+        </Style>
+        <Style TargetType="MenuItem">
+            <Setter Property="Padding" Value="13,8" />
+            <Setter Property="Foreground" Value="#204D36" />
+            <Style.Triggers>
+                <Trigger Property="IsHighlighted" Value="True">
+                    <Setter Property="Background" Value="#E0EEE4" />
+                </Trigger>
+                <Trigger Property="IsEnabled" Value="False">
+                    <Setter Property="Opacity" Value="0.5" />
+                </Trigger>
+            </Style.Triggers>
+        </Style>
         <!-- ==================== Color tokens ==================== -->
         <SolidColorBrush x:Key="PrimaryBrush" Color="#166534" />
         <SolidColorBrush x:Key="PrimaryHoverBrush" Color="#14532D" />
@@ -17,7 +41,7 @@
         <SolidColorBrush x:Key="ActiveFilterBgBrush" Color="#E3F3E7" />
         <SolidColorBrush x:Key="ActiveFilterBorderBrush" Color="#6FAF80" />
         <SolidColorBrush x:Key="FocusBrush" Color="#B45309" />
-        <SolidColorBrush x:Key="BackgroundBrush" Color="#F8FAFC" />
+        <SolidColorBrush x:Key="BackgroundBrush" Color="#F2F5F3" />
         <SolidColorBrush x:Key="SurfaceBrush" Color="#FFFFFF" />
         <SolidColorBrush x:Key="HeaderBgBrush" Color="#F0F4F1" />
         <SolidColorBrush x:Key="StripeBrush" Color="#FAFBFA" />
@@ -68,7 +92,7 @@
             <Setter Property="Template">
                 <Setter.Value>
                     <ControlTemplate TargetType="Button">
-                        <Border x:Name="Bd" CornerRadius="4"
+                        <Border x:Name="Bd" CornerRadius="8"
                                 Background="{TemplateBinding Background}"
                                 BorderBrush="{TemplateBinding BorderBrush}"
                                 BorderThickness="1"

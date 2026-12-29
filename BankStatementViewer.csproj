@@ -16,7 +16,7 @@
     <AssemblyName>BankStatementViewer</AssemblyName>
     <StartupObject>BankStatementViewer.App</StartupObject>
     <ApplicationIcon>005-money.ico</ApplicationIcon>
-    <Version>1.1.19</Version>
+    <Version>1.1.22-test.1</Version>
   </PropertyGroup>
 
   <!-- Test sources live under the repository root but must only compile in the test project. -->

@@ -3,6 +3,10 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         Title="تنظیمات FTP" Width="560" SizeToContent="Height" WindowStartupLocation="CenterOwner"
         FlowDirection="RightToLeft" ResizeMode="NoResize" FontFamily="Tahoma" Background="{DynamicResource BackgroundBrush}">
+    <DockPanel>
+        <Border DockPanel.Dock="Top" Style="{StaticResource DialogHeaderStyle}">
+            <TextBlock Text="{Binding Title, RelativeSource={RelativeSource AncestorType=Window}}" Foreground="White" FontSize="15" FontWeight="Bold" />
+        </Border>
     <Grid Margin="16">
         <Grid.ColumnDefinitions><ColumnDefinition Width="125"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
         <Grid.RowDefinitions>
@@ -27,4 +31,5 @@
         </StackPanel>
         <TextBlock Grid.Row="5" Grid.ColumnSpan="2" Text="ارتباط FTP معمولی رمزگذاری شبکه ندارد." Foreground="#A65A00" Margin="4,8,4,0"/>
     </Grid>
+    </DockPanel>
 </Window>
